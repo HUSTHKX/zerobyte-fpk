@@ -9,21 +9,21 @@
   "apps": {
     "zerobyte": {
       "display_name": "Zerobyte 加密备份",
-      "version": "0.45.1",
-      "download_url": "https://github.com/HUSTHKX/zerobyte-fpk/releases/download/v0.45.1/zerobyte-x86-0.45.1.fpk",
+      "version": "0.46.0",
+      "download_url": "https://github.com/HUSTHKX/zerobyte-fpk/releases/download/v0.46.0/zerobyte-x86-0.46.0.fpk",
       "platform": "x86",
-      "sha256": "beb6c7dd6e0709468153903b847252eff7393bc65d1fcb646784db97738959fe",
-      "size_bytes": 105669249,
+      "sha256": "20c5091d64622070a9b713b37869521c7f43ccc51828c30045eb81177fe7f041",
+      "size_bytes": 105711822,
       "categories": [
         "备份"
       ],
-      "desc": "Zerobyte 0.45.1，基于官方镜像构建，中文界面，内置 restic/rclone/shoutrrr。",
+      "desc": "Zerobyte 0.46.0，基于官方镜像构建，中文界面，内置 restic/rclone/shoutrrr。",
       "homepage": "https://github.com/nicotsx/zerobyte",
       "bug_report_url": "https://github.com/HUSTHKX/zerobyte-fpk/issues",
       "maintainer": "HUSTHKX",
       "distributor": "HUSTHKX",
-      "updated_at": "2026-11-29",
-      "changelog": "基于官方镜像 0.45.1 构建。"
+      "updated_at": "2026-11-30",
+      "changelog": "基于官方镜像 0.46.0 构建。"
     }
   }
 }
